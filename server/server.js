@@ -10,14 +10,20 @@ const connectDB = require("./config/db");
 
 
 dotenv.config();
-console.log("Cloud Name:", process.env.CLOUDINARY_NAME);
-console.log("Cloud Key:", process.env.CLOUDINARY_KEY);
-console.log("Cloud Secret:", !!process.env.CLOUDINARY_SECRET);
+
 connectDB();
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://your-vercel-app.vercel.app",
+    ],
+    credentials: true,
+  })
+);
 app.use(express.json());
 
 app.use("/api/products", productRoutes);
