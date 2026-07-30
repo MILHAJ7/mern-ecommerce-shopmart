@@ -1,21 +1,18 @@
 import axios from "axios";
 
 const api = axios.create({
- baseURL: "https://shopzone-backend-3jqh.onrender.com/api",
+  baseURL: "https://shopzone-backend-3jqh.onrender.com/api",
 });
 
-// Add JWT token automatically to every request
-api.interceptors.request.use(
-  (config) => {
-    const token = localStorage.getItem("token");
+// Automatically send JWT token
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem("token");
 
-    if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
-    }
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
 
-    return config;
-  },
-  (error) => Promise.reject(error)
-);
+  return config;
+});
 
 export default api;
