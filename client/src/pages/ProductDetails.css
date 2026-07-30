@@ -1,0 +1,143 @@
+.details-page{
+    min-height:100vh;
+    padding:50px 20px;
+    background:#f5f7fb;
+}
+
+.details-card{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.details-image{
+    background:#fafafa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.details-image img{
+    width:100%;
+    max-width:450px;
+    transition:.4s;
+}
+
+.details-image img:hover{
+    transform:scale(1.08);
+}
+
+.details-content{
+    padding:50px;
+}
+
+.category{
+    background:#2563eb;
+    color:white;
+    padding:6px 15px;
+    border-radius:20px;
+    display:inline-block;
+    margin-bottom:15px;
+}
+
+.details-content h1{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.rating{
+    color:#ffb400;
+    margin-bottom:20px;
+}
+
+.details-content h2{
+    color:#16a34a;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.details-content p{
+    color:#555;
+    line-height:1.8;
+}
+
+.stock{
+    margin:25px 0;
+    font-size:18px;
+    font-weight:600;
+}
+
+.in-stock{
+    color:#16a34a;
+}
+
+.out-stock{
+    color:red;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+}
+
+.cart-btn{
+    flex:1;
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-size:17px;
+    transition:.3s;
+}
+
+.buy-btn{
+    flex:1;
+    border:none;
+    background:#111827;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-size:17px;
+    transition:.3s;
+}
+
+.cart-btn:hover,
+.buy-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.loading{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    font-weight:bold;
+}
+
+@media(max-width:900px){
+
+.details-card{
+grid-template-columns:1fr;
+}
+
+.details-content{
+padding:30px;
+}
+
+.details-content h1{
+font-size:30px;
+}
+
+}

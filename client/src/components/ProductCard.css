@@ -1,0 +1,136 @@
+/* ProductCard.css */
+.product-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-image {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--gray-100);
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+.quick-add {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: var(--black);
+  color: var(--gold);
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.25s var(--ease);
+}
+
+.product-card:hover .quick-add {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-info {
+  padding: 16px 18px 20px;
+}
+
+.product-category {
+  font-size: 12px;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.product-title {
+  font-size: 16px;
+  margin: 4px 0 8px;
+}
+
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--black);
+  font-size: 16px;
+}
+
+.old-price {
+  font-size: 13px;
+  color: var(--gray-500);
+  text-decoration: line-through;
+}
+/* Buttons */
+.product-buttons{
+    display:flex;
+    gap:12px;
+    margin-top:20px;
+}
+
+.cart-btn,
+.view-btn{
+    flex:1;
+    text-align:center;
+    padding:12px 16px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    transition:all .3s ease;
+    cursor:pointer;
+}
+
+/* Add to Cart */
+.cart-btn{
+    border:none;
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:#fff;
+}
+
+.cart-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+
+/* View Button */
+.view-btn{
+    background:#ffffff;
+    color:#111827;
+    border:2px solid #2563eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.view-btn:hover{
+    background:#2563eb;
+    color:#fff;
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+}

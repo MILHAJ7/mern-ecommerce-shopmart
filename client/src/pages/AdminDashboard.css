@@ -1,0 +1,158 @@
+/* Background */
+.admin-page{
+    min-height:100vh;
+    padding:40px;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+}
+
+/* Heading */
+.admin-title{
+    color:#fff;
+    text-align:center;
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:35px;
+}
+
+/* Glass Card */
+.glass-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.glass-card .card-body{
+    padding:30px;
+}
+
+/* Form */
+.glass-card input{
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    padding:14px;
+    margin-bottom:15px;
+}
+
+.glass-card input:focus{
+    background:rgba(255,255,255,.12);
+    color:#fff;
+    box-shadow:0 0 15px rgba(0,255,255,.35);
+}
+
+.glass-card input::placeholder{
+    color:#ccc;
+}
+
+/* Table */
+.table{
+    color:#fff;
+}
+
+.table thead{
+    background:#2563eb;
+}
+
+.table thead th{
+    border:none;
+}
+
+.table tbody tr{
+    transition:.3s;
+}
+
+.table tbody tr:hover{
+    background:rgba(255,255,255,.08);
+    transform:scale(1.01);
+}
+
+/* Product Image */
+.product-img{
+    width:65px;
+    height:65px;
+    object-fit:cover;
+    border-radius:12px;
+    border:2px solid white;
+}
+
+/* Buttons */
+.btn-edit{
+    background:#f59e0b;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:8px 16px;
+    transition:.3s;
+}
+
+.btn-edit:hover{
+    transform:translateY(-2px);
+    box-shadow:0 5px 18px rgba(245,158,11,.5);
+}
+
+.btn-delete{
+    background:#ef4444;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:8px 16px;
+    transition:.3s;
+}
+
+.btn-delete:hover{
+    transform:translateY(-2px);
+    box-shadow:0 5px 18px rgba(239,68,68,.45);
+}
+
+.btn-save{
+    background:#10b981;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:10px 25px;
+}
+
+.btn-cancel{
+    background:#64748b;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:10px 25px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.admin-page{
+padding:15px;
+}
+
+.admin-title{
+font-size:28px;
+}
+
+.table{
+font-size:13px;
+}
+
+.product-img{
+width:50px;
+height:50px;
+}
+
+}
